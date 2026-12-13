@@ -41,8 +41,8 @@ def confusion_counts(y_true, y_pred):
 def precision_recall(y_true, y_pred):
     """precision = TP / (TP + FP), recall = TP / (TP + FN). Use 0.0 when the bottom is 0."""
     tn, fp, fn, tp = confusion_counts(y_true, y_pred)
-    precision = tp / (tp + fp)
-    recall = tp / (tp + fn)
+    precision = tp / (tp + fp) if (tp + fp) > 0 else 0.0
+    recall = tp / (tp + fn) if (tp + fn) > 0 else 0.0
     return round(precision, 3), round(recall, 3)
 
 

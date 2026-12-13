@@ -64,5 +64,10 @@ def test_confusion_counts_returns_correct_order():
     assert ml_utils.confusion_counts(y_true, y_pred) == (3, 1, 2, 2)
 
 
+def test_precision_recall_handles_zero_denominators():
+    assert ml_utils.precision_recall([1, 1, 0], [0, 0, 0]) == (0.0, 0.0)
+
+
+
 
 
