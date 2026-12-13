@@ -12,9 +12,9 @@ def encode_labels(values):
 
 def split_and_scale(X, y, test_size=0.25, seed=42):
     """Split first (stratified), then fit the scaler on the TRAINING rows only."""
-    scaler = StandardScaler().fit(X)
     X_train, X_test, y_train, y_test = train_test_split(
         X, y, test_size=test_size, random_state=seed, stratify=y)
+    scaler = StandardScaler().fit(X_train)
     return scaler.transform(X_train), scaler.transform(X_test), y_train, y_test, scaler
 
 
