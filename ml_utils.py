@@ -32,9 +32,9 @@ def confusion_counts(y_true, y_pred):
         elif actual == 0 and predicted == 0:
             tn += 1
         elif actual == 1 and predicted == 0:
-            fp += 1
-        else:
             fn += 1
+        else:
+            fp += 1
     return tn, fp, fn, tp
 
 

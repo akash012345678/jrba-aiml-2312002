@@ -57,4 +57,12 @@ def test_apply_threshold_inclusive_and_custom_threshold():
     assert ml_utils.apply_threshold([0.3, 0.29], 0.3) == [1, 0]
 
 
+def test_confusion_counts_returns_correct_order():
+    y_true = [1, 0, 1, 1, 0, 0, 1, 0]
+    y_pred = [1, 0, 0, 1, 1, 0, 0, 0]
+
+    assert ml_utils.confusion_counts(y_true, y_pred) == (3, 1, 2, 2)
+
+
+
 
