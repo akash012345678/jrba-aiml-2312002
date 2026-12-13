@@ -1,0 +1,241 @@
+ticket_id,text,category
+T501,"hi, speed slow, i want refund for this month please help",billing
+T502,"hi, shifted house, now net slow kindly do the needful",slow_speed
+T503,"dear team, net varala since morning?",no_connection
+T504,Hello speed very slow in the evening!!,slow_speed
+T505,"urgent: video calls keep freezing, speed is low",slow_speed
+T506,"red light blinking on the router, no connection",no_connection
+T507,"dear team, download speed dropped after rain pls check",slow_speed
+T508,"Sir line down, please send technician please help",no_connection
+T509,"hi, i was billed for pro plan but i use basic kindly do the needful",billing
+T510,hello charged twice for march bill please help,billing
+T511,discount promised by agent not applied in bill,billing
+T512,sir wifi connected but no internet access kindly do the needful,no_connection
+T513,"Hello new user, setup not done yet!!",installation
+T514,Upload speed is very poor - customer id mfn1595,slow_speed
+T515,"Hello video calls keep freezing, speed is low?",slow_speed
+T516,net romba slow ah iruku,slow_speed
+T517,"Hi, new connection request for kk nagar",installation
+T518,SIR INSTALLATION CHARGES HOW MUCH,installation
+T519,wifi connected but no internet access pls check,no_connection
+T520,GETTING ONLY 10 MBPS ON A 100 MBPS PLAN,slow_speed
+T521,no internet since last night,no_connection
+T522,HELLO INTERNET COMPLETELY DOWN IN OUR STREET KINDLY DO THE NEEDFUL,no_connection
+T523,SIR PLAN SAYS 200 MBPS BUT SPEED IS LESS THAN 12 PLS CHECK,slow_speed
+T524,wifi connected but no internet access pls check,no_connection
+T525,"Urgent: net illa, totally disconnected - customer id mfn1553",no_connection
+T526,Hello i was billed for pro plan but i use basic!!,billing
+T527,"line down, please send technician",no_connection
+T528,SIR PAID THROUGH UPI BUT PAYMENT NOT UPDATED,billing
+T529,Net romba slow ah iruku?,slow_speed
+T530,"netflix not loading properly, very slow",slow_speed
+T531,urgent: i was billed for pro plan but i use basic,billing
+T532,hello getting only 12 mbps on a 100 mbps plan - customer id MFN1079,slow_speed
+T533,Internet stopped working suddenly!!,no_connection
+T534,Hello connection lost after the storm - customer id mfn1531,no_connection
+T535,urgent: speed test shows 12 mbps only?,slow_speed
+T536,When will the technician come to install please help,installation
+T537,urgent: why is my bill 200 instead of 699,billing
+T538,"New user, setup not done yet",installation
+T539,Paid through upi but payment not updated,billing
+T540,upload speed is very poor,slow_speed
+T541,Urgent: los light is red and nothing works pls check,no_connection
+T542,PLEASE INSTALL FIBRE IN MY NEW FLAT IN KK NAGAR KINDLY DO THE NEEDFUL,installation
+T543,installation charges how much,installation
+T544,"Dear team, online class lagging because of slow internet please help",slow_speed
+T545,sir after new installation speed is slow,slow_speed
+T546,Router installation pending for 5 days pls check,installation
+T547,sir plan says 200 mbps but speed is less than 5 - customer id MFN1232,slow_speed
+T548,Browsing is slow after 7 pm pls check,slow_speed
+T549,late fee added even though i paid on time pls check,billing
+T550,sir youtube buffering all the time,slow_speed
+T551,"dear team, router installation pending for 3 days",installation
+T552,"dear team, power came back but internet did not?",no_connection
+T553,"fibre cable cut near my house, no internet pls check",no_connection
+T554,sir my account shows due amount but already paid!!,billing
+T555,sir want new connection at my shop?,installation
+T556,Refund not received for cancelled plan kindly do the needful,billing
+T557,sir after new installation speed is slow pls check,slow_speed
+T558,"shifted house, now net slow kindly do the needful",slow_speed
+T559,download speed dropped after rain!!,slow_speed
+T560,"Hi, bill amount is wrong this month?",billing
+T561,"hi, net illa, totally disconnected please help",no_connection
+T562,"hi, router shows no signal since last night kindly do the needful",no_connection
+T563,Net romba slow ah iruku!!,slow_speed
+T564,Plan says 200 mbps but speed is less than 5,slow_speed
+T565,"red light blinking on the router, no connection",no_connection
+T566,"Hi, when will the technician come to install",installation
+T567,paid through upi but payment not updated - customer id MFN1600,billing
+T568,need to shift connection to new house,installation
+T569,"hello line down, please send technician?",no_connection
+T570,Net varala since morning!!,no_connection
+T571,Bill romba adhigam this month why?,billing
+T572,REFUND NOT RECEIVED FOR CANCELLED PLAN PLEASE HELP,billing
+T573,Urgent: please send gst invoice for april!!,billing
+T574,Sir extra 350 rupees added in my bill,billing
+T575,Hello net varala since morning?,no_connection
+T576,"Dear team, router shows no signal since last night pls check",no_connection
+T577,"dear team, need to shift connection to new house",installation
+T578,"hi, netflix not loading properly, very slow?",slow_speed
+T579,"dear team, speed very slow in the evening",slow_speed
+T580,"dear team, installation charges how much kindly do the needful",installation
+T581,Internet slow since last night,slow_speed
+T582,"Hi, net varala since morning please help",no_connection
+T583,getting only 20 mbps on a 100 mbps plan,slow_speed
+T584,Why is my bill 350 instead of 699?,billing
+T585,wifi speed low in all rooms,slow_speed
+T586,charged twice for march bill,billing
+T587,urgent: internet completely down in our street!!,no_connection
+T588,autopay deducted money two times?,billing
+T589,"Dear team, my account shows due amount but already paid",billing
+T590,want to relocate my router to upstairs room,installation
+T591,"Dear team, bill romba adhigam this month why - customer id mfn1208",billing
+T592,SIR CHARGED TWICE FOR JUNE BILL KINDLY DO THE NEEDFUL,billing
+T593,urgent: autopay deducted money two times pls check,billing
+T594,sir please schedule installation on sunday pls check,installation
+T595,Sir internet not working at all for 3 days - customer id mfn1009,no_connection
+T596,"DEAR TEAM, POWER CAME BACK BUT INTERNET DID NOT PLEASE HELP",no_connection
+T597,Upi payment failed but money debited,billing
+T598,hello download speed dropped after rain?,slow_speed
+T599,urgent: internet completely down in our street please help,no_connection
+T600,hello router installation pending for 5 days,installation
+T601,hello please install fibre in my new flat in vadipatti kindly do the needful,installation
+T602,hello speed test shows 5 mbps only please help,slow_speed
+T603,urgent: bill amount is wrong this month please help,billing
+T604,"sir no internet for 3 days, reduce my bill please help",billing
+T605,Bill amount is wrong this month,billing
+T606,Address change and reinstallation needed - customer id mfn1562,installation
+T607,"Dear team, i was billed for pro plan but i use basic?",billing
+T608,plan says 200 mbps but speed is less than 12,slow_speed
+T609,"dear team, my account shows due amount but already paid - customer id MFN1153",billing
+T610,urgent: need extra cable length for installation kindly do the needful,installation
+T611,Sir technician did not come for installation today please help,installation
+T612,urgent: please send gst invoice for march - customer id MFN1559,billing
+T613,urgent: installation done but bill shows extra charge pls check,billing
+T614,Need extra cable length for installation!!,installation
+T615,sir please schedule installation on sunday - customer id MFN1335,installation
+T616,"video calls keep freezing, speed is low",slow_speed
+T617,"dear team, internet not working at all for 2 days please help",no_connection
+T618,urgent: getting only 10 mbps on a 100 mbps plan kindly do the needful,slow_speed
+T619,urgent: can you install connection at my office please help,installation
+T620,Hello please install fibre in my new flat in anna nagar kindly do the needful,installation
+T621,gaming ping high and speed slow please help,slow_speed
+T622,My account shows due amount but already paid - customer id mfn1593,billing
+T623,refund not received for cancelled plan - customer id MFN1269,billing
+T624,hello please send gst invoice for june?,billing
+T625,sir los light is red and nothing works,no_connection
+T626,sir charged twice for may bill,billing
+T627,whole area has no connection kindly do the needful,no_connection
+T628,browsing is slow after 7 pm - customer id MFN1539,slow_speed
+T629,"Netflix not loading properly, very slow - customer id mfn1320",slow_speed
+T630,internet not working at all for 2 days,no_connection
+T631,"dear team, technician did not come for installation today please help",installation
+T632,SIR NO INTERNET SINCE YESTERDAY PLEASE HELP,no_connection
+T633,urgent: want to relocate my router to upstairs room - customer id MFN1449,installation
+T634,"Dear team, upi payment failed but money debited pls check",billing
+T635,"Hi, no internet since yesterday",no_connection
+T636,Internet slow since last night pls check,slow_speed
+T637,Hello discount promised by agent not applied in bill,billing
+T638,sir extra 500 rupees added in my bill kindly do the needful,billing
+T639,sir gaming ping high and speed slow,slow_speed
+T640,speed very slow in the evening!!,slow_speed
+T641,Please send gst invoice for april?,billing
+T642,"hi, discount promised by agent not applied in bill!!",billing
+T643,technician did not come for installation today?,installation
+T644,hello wifi speed low in all rooms pls check,slow_speed
+T645,"dear team, can you install connection at my office",installation
+T646,"Net illa, totally disconnected",no_connection
+T647,"sir red light blinking on the router, no connection - customer id MFN1447",no_connection
+T648,urgent: technician came but internet still not working pls check,no_connection
+T649,sir autopay deducted money two times kindly do the needful,billing
+T650,Upload speed is very poor please help,slow_speed
+T651,whole area has no connection please help,no_connection
+T652,"HELLO FIBRE CABLE CUT NEAR MY HOUSE, NO INTERNET?",no_connection
+T653,Need receipt for cash payment - customer id mfn1025,billing
+T654,power came back but internet did not please help,no_connection
+T655,los light is red and nothing works?,no_connection
+T656,online class lagging because of slow internet?,slow_speed
+T657,Need to shift connection to new house - customer id mfn1523,installation
+T658,internet stopped working suddenly,no_connection
+T659,Urgent: late fee added even though i paid on time pls check,billing
+T660,"bill paid, please activate connection soon",installation
+T661,sir internet completely down in our street,no_connection
+T662,"dear team, net romba slow ah iruku",slow_speed
+T663,hello paid through upi but payment not updated,billing
+T664,sir paid the bill but still no internet kindly do the needful,no_connection
+T665,Urgent: internet not working at all for 5 days!!,no_connection
+T666,HELLO CONNECTION LOST AFTER THE STORM,no_connection
+T667,urgent: download speed dropped after rain,slow_speed
+T668,please schedule installation on sunday!!,installation
+T669,ONLINE CLASS LAGGING BECAUSE OF SLOW INTERNET PLEASE HELP,slow_speed
+T670,can you install connection at my office,installation
+T671,"hi, refund not received for cancelled plan please help",billing
+T672,"hi, no internet since yesterday - customer id MFN1231",no_connection
+T673,"hi, connection lost after the storm!!",no_connection
+T674,sir speed test shows 5 mbps only - customer id MFN1074,slow_speed
+T675,want to relocate my router to upstairs room!!,installation
+T676,"Dear team, whole area has no connection",no_connection
+T677,urgent: online class lagging because of slow internet - customer id MFN1435,slow_speed
+T678,upi payment failed but money debited kindly do the needful,billing
+T679,"dear team, fibre cable cut near my house, no internet - customer id MFN1523",no_connection
+T680,"hi, charged twice for june bill",billing
+T681,late fee added even though i paid on time pls check,billing
+T682,urgent: want new connection at my shop,installation
+T683,urgent: why is my bill 200 instead of 699,billing
+T684,"hi, need receipt for cash payment please help",billing
+T685,"hello bill paid, please activate connection soon kindly do the needful",installation
+T686,extra 500 rupees added in my bill kindly do the needful,billing
+T687,"dear team, new connection request for melur pls check",installation
+T688,"dear team, technician came but internet still not working",no_connection
+T689,sir youtube buffering all the time kindly do the needful,slow_speed
+T690,"hi, paid the bill but still no internet",no_connection
+T691,sir speed test shows 12 mbps only kindly do the needful,slow_speed
+T692,urgent: internet slow since 2 days pls check,slow_speed
+T693,urgent: router shows no signal since last night,no_connection
+T694,new connection request for vadipatti?,installation
+T695,Hello youtube buffering all the time,slow_speed
+T696,"HI, WHOLE AREA HAS NO CONNECTION - CUSTOMER ID MFN1176",no_connection
+T697,"BOOKED NEW CONNECTION 3 DAYS AGO, NO UPDATE",installation
+T698,"hi, speed slow, i want refund for this month please help",billing
+T699,"dear team, need receipt for cash payment?",billing
+T700,URGENT: POWER CAME BACK BUT INTERNET DID NOT - CUSTOMER ID MFN1067,no_connection
+T701,"LINE DOWN, PLEASE SEND TECHNICIAN",no_connection
+T702,hello want new connection at my shop?,installation
+T703,extra 500 rupees added in my bill,billing
+T704,Autopay deducted money two times pls check,billing
+T705,"hi, wifi speed low in all rooms please help",slow_speed
+T706,"hi, connection lost after the storm pls check",no_connection
+T707,"hi, booked new connection 4 days ago, no update",installation
+T708,sir speed very slow in the evening kindly do the needful,slow_speed
+T709,"hi, upi payment failed but money debited kindly do the needful",billing
+T710,Upload speed is very poor!!,slow_speed
+T711,BILL ROMBA ADHIGAM THIS MONTH WHY - CUSTOMER ID MFN1176,billing
+T712,"booked new connection 3 days ago, no update",installation
+T713,"hello red light blinking on the router, no connection pls check",no_connection
+T714,"hi, address change and reinstallation needed",installation
+T715,sir bill romba adhigam this month why kindly do the needful,billing
+T716,Los light is red and nothing works pls check,no_connection
+T717,internet stopped working suddenly!!,no_connection
+T718,urgent: youtube buffering all the time kindly do the needful,slow_speed
+T719,"Hi, browsing is slow after 7 pm kindly do the needful",slow_speed
+T720,sir address change and reinstallation needed?,installation
+T721,urgent: when will the technician come to install - customer id MFN1078,installation
+T722,"Hi, router shows no signal since yesterday",no_connection
+T723,urgent: net varala since morning,no_connection
+T724,hello late fee added even though i paid on time please help,billing
+T725,"hello fibre cable cut near my house, no internet!!",no_connection
+T726,"HELLO NET ILLA, TOTALLY DISCONNECTED KINDLY DO THE NEEDFUL",no_connection
+T727,"no internet for 3 days, reduce my bill",billing
+T728,"dear team, gaming ping high and speed slow kindly do the needful",slow_speed
+T729,"hi, discount promised by agent not applied in bill?",billing
+T730,Bill amount is wrong this month pls check,billing
+T731,Sir need receipt for cash payment pls check,billing
+T732,"video calls keep freezing, speed is low",slow_speed
+T733,why is my bill 200 instead of 699?,billing
+T734,Internet stopped working suddenly,no_connection
+T735,Internet slow since 2 days pls check,slow_speed
+T736,NO INTERNET SINCE YESTERDAY,no_connection
+T737,"dear team, installation done but bill shows extra charge - customer id MFN1234",billing
+T738,sir need extra cable length for installation - customer id MFN1123,installation
+T739,hello wifi connected but no internet access pls check,no_connection
+T740,"dear team, bill amount is wrong this month pls check",billing
